@@ -1,0 +1,214 @@
+:root{
+    --mainBackground: #1F2937;
+    --offWhite: #F9FAF8;
+    --lightGrey: #E5E7EB;
+    --blue: #3882F6;
+    --tan: #1F2937;
+
+    --textSmall: 18px;
+    --textMedium: 24px;
+    --textLarger: 36px;
+    --textXLarge: 48px;
+
+    --containerPadding: 100px 80px;
+}
+
+* {
+	vertical-align: baseline;
+	font-weight: inherit;
+	font-family: "Roboto", sans-serif;
+	font-style: inherit;
+	font-size: 100%;
+	border: 0 none;
+	outline: 0;
+	padding: 0;
+	margin: 0;
+	}
+
+
+a, a:visited{
+    text-decoration: none;
+    color: var(--offWhite);
+}
+
+li{
+    list-style: none;
+}
+
+/* Header / Nav Section */
+
+header{
+    background-color: var(--mainBackground);
+    padding: 0px 80px;
+}
+
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img{
+    height: 65px;
+}
+
+#mainNavLinks{
+    display: flex;
+    gap: 30px;
+}
+
+/* Title Section */
+
+.titleSection{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 20px;
+    padding: var(--containerPadding);
+    background-color: var(--mainBackground);
+}
+
+.textWithBtn{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--offWhite);
+}
+
+.textWithBtn h1{
+    font-size: var(--textXLarge);
+    font-weight: 700;
+}
+
+.textWithBtn p{
+    font-size: var(--textSmall);
+    font-weight: lighter;
+}
+
+.textWithBtn button{
+    background-color: var(--blue);
+    color: var(--offWhite);
+    padding: 10px 15px;
+    width: 50%;
+    border-radius: 10px;
+}
+
+.mainImg{
+    flex: 1;
+}
+
+/* Photo Section */
+
+.photoSection{
+    display: flex;
+    flex-direction: column;
+    padding: var(--containerPadding);
+}
+
+h3{
+    text-align: center;
+    padding-bottom: 50px;
+    font-size: var(--textMedium);
+    font-weight: 700;
+}
+
+.cardSection{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+.imgCard{
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items:  center;
+}
+
+.imgCard p {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.imgContainer{
+    border-radius: 10px;
+    border: 5px solid var(--blue);
+    display: inline-flex;
+}
+
+.imgContainer img{
+    object-fit: cover;
+    width: 150px;
+    height: 150px;
+    border-radius: 5px;
+}
+
+
+/* Quote Section */
+
+.quoteSection{
+    background-color: var(--lightGrey);
+    padding: 100px 150px;
+}
+
+.quote{
+    font-size: var(--textLarger);
+    font-style: italic;
+    font-weight: 200;
+}
+
+.author{
+    font-size: var(--textSmall);
+    font-weight: 700;
+    display: flex;
+    justify-content: right;
+}
+
+
+/* Call To Action Section */
+
+.actionSection{
+    padding: var(--containerPadding);
+    color: var(--offWhite);
+}
+
+.actionContainer{
+    background-color: var(--blue);
+    display: flex;
+    align-items: center;
+    padding: 50px 80px;
+    border-radius: 10px;
+    gap: 20px;
+}
+
+.actionText{
+    flex:2;
+    font-weight: 200;
+}
+
+h6{
+    font-size: var(--textMedium);
+    font-weight: 700;
+}
+
+.actionBtn button{
+    padding: 10px 20px;
+    background-color: transparent;
+    color: var(--offWhite);
+    font-weight: 700;
+    border: 2px solid var(--offWhite);
+    border-radius: 10px;
+}
+
+
+/* Footer */
+footer{
+    text-align: center;
+    background-color: var(--mainBackground);
+    color: var(--offWhite);
+    font-size: var(--textSmall);
+    font-weight: lighter;
+    padding: 40px 0px;
+}
+
